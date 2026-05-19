@@ -10,7 +10,7 @@ Recognizes 7 emotions: **Angry · Disgust · Fear · Happy · Neutral · Sad · 
 
 My professor said Google Colab was "the easy way" to run TensorFlow. I took that as a challenge.
 
-Instead of using Colab, I configured a full local deep learning environment from scratch — CUDA 12.5 + cuDNN 9.3 + WSL2 + Anaconda — documented in a 31-page technical manual. This project was built and trained in that environment.
+Instead of using Colab, I configured a full local deep learning environment from scratch — CUDA 12.5 + cuDNN 9.3 + WSL2 + Anaconda — documented in a [31-page technical manual](docs/Manual%20de%20Usuario%20Tensorflow%20V3.pdf). This project was built and trained in that environment.
 
 ---
 
